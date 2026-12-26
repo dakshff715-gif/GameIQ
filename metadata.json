@@ -1,0 +1,6 @@
+{
+  "name": "GameIQ",
+  "description": "AI-powered esports gaming analytics, OCR stat tracking, performance history, training center, and personalized coaching across top competitive titles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
